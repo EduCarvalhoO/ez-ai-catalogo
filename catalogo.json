@@ -1,15 +1,11 @@
 {
-  "versaoCatalogo": 0,
-  "pacotes": [
+  "catalogVersion": 0,
+  "packages": [
     {
-      "nome": "educarvalhoo/workflow-feature",
-      "descricao": "Workflow de feature com gates: ficha, revisão, execução e entrega, com agentes (cartógrafo, arquiteto, implementador, revisor) e skills de revisão de PR e depuração.",
-      "repositorio": "https://github.com/educarvalhoo/workflow-feature",
-      "etiquetas": [
-        "workflow",
-        "revisao",
-        "agentes"
-      ]
+      "name": "educarvalhoo/workflow-feature",
+      "description": "Workflow de feature com gates: ficha, revisão, execução e entrega, com agentes (cartógrafo, arquiteto, implementador, revisor) e skills de revisão de PR e depuração.",
+      "repository": "https://github.com/educarvalhoo/workflow-feature",
+      "tags": ["workflow", "revisao", "agentes"]
     }
   ]
 }

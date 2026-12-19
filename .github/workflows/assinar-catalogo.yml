@@ -23,12 +23,12 @@ jobs:
           printf '%s' "sha256:$(sha256sum catalogo.json | cut -d' ' -f1)" > hash.txt
           cat hash.txt
       - name: Assinar o hash (keyless)
-        run: cosign sign-blob --yes --bundle harness-pacote.sigstore.json hash.txt
+        run: cosign sign-blob --yes --bundle harness-package.sigstore.json hash.txt
       - name: Publicar o bundle no commit da tag
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add harness-pacote.sigstore.json
+          git add harness-package.sigstore.json
           git commit -m "chore: bundle de assinatura de ${GITHUB_REF_NAME}"
           git tag -f "${GITHUB_REF_NAME}"
           git push --force origin "refs/tags/${GITHUB_REF_NAME}"
