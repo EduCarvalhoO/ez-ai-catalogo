@@ -3,9 +3,27 @@
   "packages": [
     {
       "name": "educarvalhoo/workflow-feature",
-      "description": "Workflow de feature com gates: ficha, revisão, execução e entrega, com agentes (cartógrafo, arquiteto, implementador, revisor) e skills de revisão de PR e depuração.",
+      "description": "Workflow de feature com gates: ficha, revisão, execução e entrega, com agentes (cartógrafo, arquiteto, implementador, revisor) e skills de revisão de PR, depuração, ajuda do ez-ai e criação de pacotes da empresa.",
       "repository": "https://github.com/educarvalhoo/workflow-feature",
-      "tags": ["workflow", "revisao", "agentes"]
+      "tags": ["workflow", "revisao", "agentes", "pacotes"]
+    },
+    {
+      "name": "educarvalhoo/policy-owasp-agentic",
+      "description": "Regras de policy alinhadas ao OWASP Agentic Skills Top 10 (AST01, AST03, AST05, AST06, AST08).",
+      "repository": "https://github.com/educarvalhoo/policy-owasp-agentic",
+      "tags": ["policy", "owasp", "conformidade", "seguranca"]
+    },
+    {
+      "name": "educarvalhoo/policy-iso27001",
+      "description": "Regras de policy que apoiam controles do Anexo A da ISO/IEC 27001:2022.",
+      "repository": "https://github.com/educarvalhoo/policy-iso27001",
+      "tags": ["policy", "iso27001", "conformidade", "seguranca"]
+    },
+    {
+      "name": "educarvalhoo/policy-soc2",
+      "description": "Regras de policy que apoiam critérios do SOC 2 (CC6, CC8 e CC9).",
+      "repository": "https://github.com/educarvalhoo/policy-soc2",
+      "tags": ["policy", "soc2", "conformidade", "seguranca"]
     }
   ]
 }
