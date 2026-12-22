@@ -6,12 +6,6 @@
       "description": "Workflow de feature com gates: ficha, revisão, execução e entrega, com agentes (cartógrafo, arquiteto, implementador, revisor) e skills de revisão de PR, depuração, ajuda do EZProof e criação de pacotes da empresa.",
       "repository": "https://github.com/educarvalhoo/workflow-feature",
       "tags": ["workflow", "revisao", "agentes", "pacotes"]
-    },
-    {
-      "name": "educarvalhoo/policy-owasp-agentic",
-      "description": "Regras de policy alinhadas ao OWASP Agentic Skills Top 10 (AST01, AST03, AST05, AST06, AST08).",
-      "repository": "https://github.com/educarvalhoo/policy-owasp-agentic",
-      "tags": ["policy", "owasp", "conformidade", "seguranca"]
     }
   ]
 }
